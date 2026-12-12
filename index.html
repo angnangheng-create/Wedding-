@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>សិរីមង្គលអាពាហ៍ពិពាហ៍</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #c59b27;
+            --accent-color: #d98a96;
+            --bg-color: #fdf8f5;
+            --text-color: #4a4a4a;
+        }
+        body {
+            font-family: 'Kantumruy Pro', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            background: #ffffff;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            overflow: hidden;
+        }
+        .hero {
+            background: linear-gradient(180deg, #fff5f7 0%, #ffffff 100%);
+            padding: 50px 20px;
+            border-bottom: 2px solid #f3dce0;
+        }
+        .moul-title {
+            font-family: 'Moul', serif;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        .couple-names {
+            font-family: 'Moul', serif;
+            font-size: 1.7rem;
+            color: #b55d6b;
+            margin: 25px 0;
+        }
+        .couple-names span {
+            display: block;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin: 5px 0;
+        }
+        .section {
+            padding: 35px 20px;
+            border-bottom: 1px solid #f5eaec;
+        }
+        .section-title {
+            font-family: 'Moul', serif;
+            color: var(--primary-color);
+            font-size: 1.15rem;
+            margin-bottom: 15px;
+        }
+        .parents-grid {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            margin: 20px 0;
+            gap: 10px;
+        }
+        .parents-grid div {
+            flex: 1;
+        }
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .time-box {
+            background: var(--bg-color);
+            border: 1px solid var(--accent-color);
+            border-radius: 10px;
+            padding: 10px;
+            min-width: 55px;
+        }
+        .time-box span {
+            display: block;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #b55d6b;
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 10px;
+            border: none;
+            cursor: pointer;
+        }
+        input, textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 6px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Kantumruy Pro', sans-serif;
+        }
+        .wish-list {
+            text-align: left;
+            margin-top: 20px;
+        }
+        .wish-item {
+            background: var(--bg-color);
+            padding: 10px 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            border-left: 3px solid var(--accent-color);
+        }
+        footer {
+            padding: 20px;
+            background: #fdf8f5;
+            font-size: 0.85rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="moul-title">សិរីមង្គលអាពាហ៍ពិពាហ៍</div>
+        <p>យើងខ្ញុំមានកិត្តិយសសូមគោរពអញ្ជើញ ឯកឧត្តម លោកជំទាវ អ្នកឧកញ៉ា លោក លោកស្រី អ្នកនាងកញ្ញា ចូលរួមជាភ្ញៀវកិត្តិយស</p>
+        
+        <div class="parents-grid">
+            <div>
+                <strong>លោក ឪពុកកូនកំលោះ</strong><br>
+                <strong>លោកស្រី ម្តាយកូនកំលោះ</strong>
+            </div>
+            <div>
+                <strong>លោក ឪពុកកូនក្រមុំ</strong><br>
+                <strong>លោកស្រី ម្តាយកូនក្រមុំ</strong>
+            </div>
+        </div>
+
+        <div class="couple-names">
+            ឈ្មោះកូនកំលោះ
+            <span>&</span>
+            ឈ្មោះកូនក្រមុំ
+        </div>
+
+        <p><strong>ថ្ងៃទី ២៨ ខែ មករា ឆ្នាំ ២០២៧</strong><br>វេលាម៉ោង ៥:០០ ល្ងាច</p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">រាប់ថយក្រោយថ្ងៃពិសេស</div>
+        <div class="countdown">
+            <div class="time-box"><span id="days">00</span>ថ្ងៃ</div>
+            <div class="time-box"><span id="hours">00</span>ម៉ោង</div>
+            <div class="time-box"><span id="minutes">00</span>នាទី</div>
+            <div class="time-box"><span id="seconds">00</span>វិនាទី</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">ទីតាំងប្រារព្ធពិធី</div>
+        <p>នៅគេហដ្ឋានខាងស្រី ខេត្តសៀមរាប</p>
+        <a href="https://google.com" target="_blank" class="btn">📍 បើកមើលផែនទី (Google Maps)</a>
+    </div>
+
+    <div class="section">
+        <div class="section-title">ផ្ញើសារជូនពរគូស្វាមីភរិយា</div>
+        <input type="text" id="guestName" placeholder="ឈ្មោះរបស់អ្នក...">
+        <textarea id="guestWish" rows="3" placeholder="សរសេរពាក្យជូនពរនៅទីនេះ..."></textarea>
+        <br>
+        <button class="btn" onclick="addWish()">ផ្ញើពាក្យជូនពរ</button>
+        <div class="wish-list" id="wishList">
+            <div class="wish-item">
+                <strong>សុខា៖</strong> សូមជូនពរអ្នកទាំងពីរស្រឡាញ់គ្នាដល់ចាស់កោងខ្នង!
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        សូមអរគុណសម្រាប់វត្តមានដ៏ខ្ពង់ខ្ពស់របស់លោកអ្នក!
+    </footer>
+</div>
+
+<script>
+    const weddingDate = new Date("2027-01-28T17:00:00").getTime();
+    setInterval(function() {
+        const now = new Date().getTime();
+        const distance = weddingDate - now;
+        if (distance > 0) {
+            document.getElementById("days").innerText = Math.floor(distance / (1000 * 60 * 60 * 24));
+            document.getElementById("hours").innerText = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            document.getElementById("minutes").innerText = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            document.getElementById("seconds").innerText = Math.floor((distance % (1000 * 60)) / 1000);
+        }
+    }, 1000);
+
+    function addWish() {
+        const name = document.getElementById("guestName").value;
+        const wish = document.getElementById("guestWish").value;
+        if (name.trim() === "" || wish.trim() === "") {
+            alert("សូមបំពេញឈ្មោះ និងពាក្យជូនពរជាមុនសិន!");
+            return;
+        }
+        const wishList = document.getElementById("wishList");
+        const newWish = document.createElement("div");
+        newWish.className = "wish-item";
+        newWish.innerHTML = `<strong>${name}៖</strong> ${wish}`;
+        wishList.prepend(newWish);
+        document.getElementById("guestName").value = "";
+        document.getElementById("guestWish").value = "";
+    }
+</script>
+</body>
+</html>
